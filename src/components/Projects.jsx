@@ -6,6 +6,32 @@ import { X, ZoomIn, Calendar, MapPin, Building } from "lucide-react";
 const Projects = () => {
   const [selectedImage, setSelectedImage] = useState(null);
   const [filter, setFilter] = useState("all");
+  const galleryImages = [
+    {
+      src: "/images/gallery1.jpg",
+      alt: "Drilling Rig in Operation",
+    },
+    {
+      src: "/images/gallery2.jpg",
+      alt: "Soil Testing at Site",
+    },
+    {
+      src: "/images/gallery3.jpg",
+      alt: "Lab Equipment",
+    },
+    {
+      src: "/images/gallery4.jpg",
+      alt: "Field Technician at Work",
+    },
+    {
+      src: "/images/gallery5.jpg",
+      alt: "Borehole Drilling",
+    },
+    // {
+    //   src: "/images/gallery6.jpg",
+    //   alt: "Core Sample Inspection",
+    // },
+  ];
 
   const projects = [
     {
@@ -210,7 +236,7 @@ const Projects = () => {
       id: 24,
       image: "/residential-building-construction.jpg",
       title: "UPGRADING OF NH-205",
-      category: "ongoing",
+      category: "completed",
       location: "Himachal Pradesh",
       description:
         "Rehabilitation and upgrading of NH-205 in Himachal Pradesh.",
@@ -219,7 +245,7 @@ const Projects = () => {
       id: 25,
       image: "/residential-building-construction.jpg",
       title: "SAFETY STRUCTURES",
-      category: "ongoing",
+      category: "completed",
       location: "Jammu & Kashmir",
       date: "2023",
       description: "Widening of NH-373 in Karnataka.",
@@ -229,7 +255,7 @@ const Projects = () => {
       image: "/residential-building-construction.jpg",
       title:
         "Geotechnical investigation along the Vijayawada-Gudur railway line.",
-      category: "ongoing",
+      category: "completed",
       // location: "Jammu & Kashmir",
       // date: "2023",
       // description:
@@ -239,7 +265,7 @@ const Projects = () => {
       id: 27,
       image: "/residential-building-construction.jpg",
       title: "Highway tunnel construction in Sikkim.",
-      category: "ongoing",
+      category: "completed",
       location: "Sikkim",
       // date: "2023",
       // description:
@@ -249,22 +275,22 @@ const Projects = () => {
       id: 28,
       image: "/residential-building-construction.jpg",
       title: "EXPRESSWAY CONNECTOR",
-      category: "ongoing",
+      category: "completed",
       location: "Maharashtra",
       date: "2023",
       description:
         "Expressway connector construction for Samrudhi Mahamarg in Maharashtra.",
     },
-    // {
-    //   id: 29,
-    //   image: "/residential-building-construction.jpg",
-    //   title: "SAFETY STRUCTURES",
-    //   category: "completed",
-    //   location: "Jammu & Kashmir",
-    //   date: "2023",
-    //   description:
-    //     "Standalone safety structure development in Maharashtra.",
-    // },
+    {
+      id: 29,
+      image: "/residential-building-construction.jpg",
+      title:
+        "CONSTRUCTION OF NEW BROAD GAUGE LINE BETWEEN CHAINAGE 25.400 & CHAINAGE 66.400 (41.000 KM) INCLUDING ELECTRICAL, SIGNAL & TELECOMMUNICATION, WORKS BETWEEN THIMMARAJANAHALLI (EXCL.) & TAVAREKERE (INCL.) STATIONS IN TUMKUR-CHITRADURGA-DAVANGERE.",
+      category: "ongoing",
+      location: "Tumkar, Karnataka",
+      date: "2025",
+      description: "Standalone safety structure development in Maharashtra.",
+    },
   ];
 
   const categories = [
@@ -291,6 +317,37 @@ const Projects = () => {
   return (
     <div className="min-h-screen bg-gray-50 py-20">
       <div className="max-w-7xl mx-auto px-4">
+        <section className="py-20 bg-gray-50">
+          <div className="max-w-7xl mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-green-900 mb-4">
+                Our Work Gallery
+              </h2>
+              <p className="text-lg text-gray-600">
+                A glimpse of our field operations, lab testing, and team in
+                action.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+              {galleryImages.map((image, index) => (
+                <div
+                  key={index}
+                  className="group overflow-hidden rounded-3xl shadow-md hover:shadow-xl transition-shadow duration-300"
+                >
+                  <img
+                    src={image.src}
+                    alt={image.alt}
+                    className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="bg-white p-3 text-center text-green-900 font-medium">
+                    {image.alt}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-5xl font-bold text-gray-900 mb-6">
@@ -308,10 +365,10 @@ const Projects = () => {
             <button
               key={category.id}
               onClick={() => setFilter(category.id)}
-              className={`px-6 py-3 rounded-lg font-medium transition-all duration-300 ${
+              className={`px-6 py-3 rounded-3xl font-medium transition-all duration-300 ${
                 filter === category.id
-                  ? "bg-indigo-900 text-white shadow-lg"
-                  : "bg-white text-gray-700 hover:bg-indigo-50 hover:text-indigo-900 shadow-md"
+                  ? "bg-green-900 text-white shadow-lg"
+                  : "bg-white text-gray-700 hover:bg-green-50 hover:text-green-900 shadow-md"
               }`}
             >
               {category.name}
@@ -329,11 +386,11 @@ const Projects = () => {
               onClick={() => openLightbox(project)}
             >
               <div className="relative overflow-hidden">
-                <img
+                {/* <img
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
                   className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
-                />
+                /> */}
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
                   <ZoomIn
                     className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300"
@@ -341,7 +398,7 @@ const Projects = () => {
                   />
                 </div>
                 <div className="absolute top-4 right-4">
-                  <span className="bg-indigo-900 text-white px-3 py-1 rounded-full text-sm font-medium capitalize">
+                  <span className="bg-green-900 text-white px-3 py-1 rounded-full text-sm font-medium capitalize">
                     {project.category}
                   </span>
                 </div>
@@ -374,35 +431,31 @@ const Projects = () => {
           </h2>
           <div className="grid md:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Building className="w-8 h-8 text-indigo-900" />
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Building className="w-8 h-8 text-green-900" />
               </div>
-              <div className="text-3xl font-bold text-indigo-900 mb-2">
-                150+
-              </div>
+              <div className="text-3xl font-bold text-green-900 mb-2">150+</div>
               <div className="text-gray-600">Projects Completed</div>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <MapPin className="w-8 h-8 text-indigo-900" />
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <MapPin className="w-8 h-8 text-green-900" />
               </div>
-              <div className="text-3xl font-bold text-indigo-900 mb-2">25+</div>
+              <div className="text-3xl font-bold text-green-900 mb-2">25+</div>
               <div className="text-gray-600">Cities Covered</div>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Calendar className="w-8 h-8 text-indigo-900" />
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Calendar className="w-8 h-8 text-green-900" />
               </div>
-              <div className="text-3xl font-bold text-indigo-900 mb-2">10+</div>
+              <div className="text-3xl font-bold text-green-900 mb-2">10+</div>
               <div className="text-gray-600">Years Experience</div>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Building className="w-8 h-8 text-indigo-900" />
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Building className="w-8 h-8 text-green-900" />
               </div>
-              <div className="text-3xl font-bold text-indigo-900 mb-2">
-                100%
-              </div>
+              <div className="text-3xl font-bold text-green-900 mb-2">100%</div>
               <div className="text-gray-600">Client Satisfaction</div>
             </div>
           </div>
@@ -431,7 +484,7 @@ const Projects = () => {
                   <h3 className="text-2xl font-bold text-gray-900">
                     {selectedImage.title}
                   </h3>
-                  <span className="bg-indigo-100 text-indigo-900 px-3 py-1 rounded-full text-sm font-medium capitalize">
+                  <span className="bg-green-100 text-green-900 px-3 py-1 rounded-full text-sm font-medium capitalize">
                     {selectedImage.category}
                   </span>
                 </div>

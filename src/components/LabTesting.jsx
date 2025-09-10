@@ -124,7 +124,7 @@ const LabTesting = () => {
         <div className="grid md:grid-cols-3 gap-6 mb-16">
           <div className="relative overflow-hidden rounded-xl shadow-lg">
             <img
-              src="/modern-soil-testing-laboratory-equipment.jpg"
+              src="/test1.jpg"
               alt="Laboratory Equipment"
               className="w-full h-64 object-cover hover:scale-105 transition-transform duration-300"
             />
@@ -136,7 +136,7 @@ const LabTesting = () => {
           </div>
           <div className="relative overflow-hidden rounded-xl shadow-lg">
             <img
-              src="/soil-sample-preparation-laboratory.jpg"
+              src="/test2.jpg"
               alt="Sample Preparation"
               className="w-full h-64 object-cover hover:scale-105 transition-transform duration-300"
             />
@@ -146,7 +146,7 @@ const LabTesting = () => {
           </div>
           <div className="relative overflow-hidden rounded-xl shadow-lg">
             <img
-              src="/geotechnical-testing-analysis-laboratory.jpg"
+              src="/test3.jpg"
               alt="Testing Analysis"
               className="w-full h-64 object-cover hover:scale-105 transition-transform duration-300"
             />
@@ -186,8 +186,8 @@ const LabTesting = () => {
                   <Card>
                     <CardHeader>
                       <CardTitle className="flex items-center">
-                        <div className="w-8 h-8 bg-indigo-100 rounded-lg flex items-center justify-center mr-3">
-                          <span className="text-indigo-900 font-bold">1</span>
+                        <div className="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center mr-3">
+                          <span className="text-green-900 font-bold">1</span>
                         </div>
                         Test Procedure
                       </CardTitle>
@@ -196,7 +196,7 @@ const LabTesting = () => {
                       <ol className="space-y-3">
                         {test.procedure.map((step, index) => (
                           <li key={index} className="flex items-start">
-                            <span className="bg-indigo-900 text-white text-sm rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">
+                            <span className="bg-green-900 text-white text-sm rounded-full w-6 h-6 flex items-center justify-center mr-3 mt-0.5 flex-shrink-0">
                               {index + 1}
                             </span>
                             <span className="text-gray-700">{step}</span>
@@ -229,7 +229,7 @@ const LabTesting = () => {
                               </span>
                               <Badge
                                 variant="secondary"
-                                className="bg-indigo-100 text-indigo-900"
+                                className="bg-green-100 text-green-900"
                               >
                                 {value}
                               </Badge>
@@ -251,9 +251,9 @@ const LabTesting = () => {
                       {test.applications.map((application, index) => (
                         <div
                           key={index}
-                          className="bg-indigo-50 p-4 rounded-lg text-center"
+                          className="bg-green-50 p-4 rounded-lg text-center"
                         >
-                          <span className="text-indigo-900 font-medium">
+                          <span className="text-green-900 font-medium">
                             {application}
                           </span>
                         </div>
@@ -267,25 +267,25 @@ const LabTesting = () => {
         </div>
 
         {/* Accreditation Section */}
-        <div className="mt-16 bg-indigo-900 text-white rounded-xl p-8 text-center">
+        <div className="mt-16 bg-green-900 text-white rounded-xl p-8 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Certified & Accredited Laboratory
           </h2>
-          <p className="text-xl text-indigo-200 mb-6">
+          <p className="text-xl text-green-200 mb-6">
             Our laboratory is ISO 17025 accredited and follows international
             testing standards for accurate and reliable results.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-green-900 px-4 py-2 text-sm">
               ISO 17025 Certified
             </Badge>
-            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-green-900 px-4 py-2 text-sm">
               ASTM Standards
             </Badge>
-            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-green-900 px-4 py-2 text-sm">
               IS Code Compliant
             </Badge>
-            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-green-900 px-4 py-2 text-sm">
               Quality Assured
             </Badge>
           </div>

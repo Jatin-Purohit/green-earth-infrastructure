@@ -103,11 +103,11 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 p-8 animate-fadeInUp"
+              className="bg-white rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 p-8 animate-fadeInUp"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="flex items-start space-x-4">
-                <div className="w-16 h-16 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-900 flex-shrink-0">
+                <div className="w-16 h-16 bg-green-100 rounded-3xl flex items-center justify-center text-green-900 flex-shrink-0">
                   {service.icon}
                 </div>
                 <div className="flex-1">
@@ -121,7 +121,7 @@ const Services = () => {
                         key={featureIndex}
                         className="flex items-center text-gray-700"
                       >
-                        <div className="w-2 h-2 bg-indigo-900 rounded-full mr-3"></div>
+                        <div className="w-2 h-2 bg-green-900 rounded-full mr-3"></div>
                         {feature}
                       </li>
                     ))}
@@ -139,7 +139,7 @@ const Services = () => {
           </h2>
           <div className="grid md:grid-cols-4 gap-6">
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              <div className="w-16 h-16 bg-green-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
                 1
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -150,7 +150,7 @@ const Services = () => {
               </p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              <div className="w-16 h-16 bg-green-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
                 2
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -161,7 +161,7 @@ const Services = () => {
               </p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              <div className="w-16 h-16 bg-green-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
                 3
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -172,7 +172,7 @@ const Services = () => {
               </p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-indigo-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              <div className="w-16 h-16 bg-green-900 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
                 4
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
@@ -186,23 +186,23 @@ const Services = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="bg-indigo-900 text-white rounded-xl p-8 text-center">
+        <div className="bg-green-900 text-white rounded-xl p-8 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Ready to Start Your Project?
           </h2>
-          <p className="text-xl text-indigo-200 mb-6">
+          <p className="text-xl text-green-200 mb-6">
             Contact us today for a consultation and detailed project proposal.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="tel:+919876543210"
-              className="bg-white text-indigo-900 px-8 py-3 rounded-lg font-semibold hover:bg-indigo-50 transition-colors"
+              href="tel:+918627090587"
+              className="bg-white text-green-900 px-8 py-3 rounded-3xl font-semibold hover:bg-green-50 transition-colors"
             >
               Call Now: +91 8627090587
             </a>
             <a
               href="mailto:greenearthinfrastructure01@gmail.com"
-              className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-indigo-900 transition-colors"
+              className="border-2 border-white text-white px-8 py-3 rounded-3xl font-semibold hover:bg-white hover:text-green-900 transition-colors"
             >
               Email Us
             </a>

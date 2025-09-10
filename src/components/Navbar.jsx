@@ -20,37 +20,37 @@ const Navbar = () => {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "Lab Testing", path: "/lab-testing" },
     { name: "Projects", path: "/projects" },
+    { name: "Lab Testing", path: "/lab-testing" },
     { name: "Contact", path: "/contact" },
   ];
 
   return (
     <>
       {/* Contact Bar */}
-      <div className="bg-indigo-900 text-white py-2 px-4">
+      <div className="bg-green-900 text-white py-2 px-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center text-sm">
           <div className="flex items-center space-x-4">
             <span>Professional Geotechnical Services</span>
           </div>
           <div className="flex items-center space-x-4">
             <a
-              href="tel:+919876543210"
-              className="flex items-center space-x-1 hover:text-indigo-200 transition-colors"
+              href="tel:+918627090587"
+              className="flex items-center space-x-1 hover:text-green-200 transition-colors"
             >
               <Phone size={14} />
               <span>+91 8627090587</span>
             </a>
             <a
               href="tel:+919123456789"
-              className="flex items-center space-x-1 hover:text-indigo-200 transition-colors"
+              className="flex items-center space-x-1 hover:text-green-200 transition-colors"
             >
               <Phone size={14} />
               <span>+91 9814284447</span>
             </a>
             <a
               href="mailto:greenearthinfrastructure01@gmail.com"
-              className="flex items-center space-x-1 hover:text-indigo-200 transition-colors"
+              className="flex items-center space-x-1 hover:text-green-200 transition-colors"
             >
               <Mail size={14} />
               <span>greenearthinfrastructure01@gmail.com</span>
@@ -76,7 +76,7 @@ const Navbar = () => {
               />
               {/* <span className="text-white font-bold text-lg">GI</span> */}
               {/* <img src="/logo.png" alt="" /> */}
-              <span className="text-xl font-bold text-indigo-900">
+              <span className="text-xl font-bold text-green-900">
                 Green Earth Infrastructure
               </span>
             </Link>
@@ -89,13 +89,13 @@ const Navbar = () => {
                   to={link.path}
                   className={`relative py-2 px-1 transition-colors duration-200 ${
                     location.pathname === link.path
-                      ? "text-indigo-900 font-semibold"
-                      : "text-gray-700 hover:text-indigo-900"
+                      ? "text-green-900 font-semibold"
+                      : "text-gray-700 hover:text-green-900"
                   }`}
                 >
                   {link.name}
                   {location.pathname === link.path && (
-                    <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-indigo-900 animate-slideIn"></div>
+                    <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-green-900 animate-slideIn"></div>
                   )}
                 </Link>
               ))}
@@ -119,8 +119,8 @@ const Navbar = () => {
                   to={link.path}
                   className={`block py-2 px-4 transition-colors ${
                     location.pathname === link.path
-                      ? "text-indigo-900 font-semibold bg-indigo-50"
-                      : "text-gray-700 hover:text-indigo-900 hover:bg-gray-50"
+                      ? "text-green-900 font-semibold bg-green-50"
+                      : "text-gray-700 hover:text-green-900 hover:bg-gray-50"
                   }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >

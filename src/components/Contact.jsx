@@ -43,7 +43,7 @@ const Contact = () => {
       icon: <Phone className="w-6 h-6" />,
       title: "Phone Numbers",
       details: ["+91 8627090587", "+91 9814284447"],
-      action: "tel:+919876543210",
+      action: "tel:+918627090587",
     },
     {
       icon: <Mail className="w-6 h-6" />,
@@ -54,7 +54,11 @@ const Contact = () => {
     {
       icon: <MapPin className="w-6 h-6" />,
       title: "Office Address",
-      details: ["153 Golden Avenue", "Amritsar - 143001", "Punjab, India"],
+      details: [
+        "Shop No-01 Amb--Hmirpur Road Near HPSEB Office Amb",
+        "Una - 177203",
+        "Himachal Pradesh, India",
+      ],
       action: null,
     },
     {
@@ -183,7 +187,7 @@ const Contact = () => {
 
               <Button
                 type="submit"
-                className="w-full bg-indigo-900 hover:bg-indigo-800"
+                className="w-full bg-green-900 hover:bg-green-800"
               >
                 <Send className="w-4 h-4 mr-2" />
                 Send Message
@@ -196,11 +200,11 @@ const Contact = () => {
             {contactInfo.map((info, index) => (
               <Card
                 key={index}
-                className="hover:shadow-lg transition-shadow duration-300"
+                className="hover:shadow-lg transition-shadow duration-300 rounded-3xl"
               >
                 <CardHeader>
                   <CardTitle className="flex items-center">
-                    <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-900 mr-4">
+                    <div className="w-12 h-12 bg-green-100 rounded-3xl flex items-center justify-center text-green-900 mr-4">
                       {info.icon}
                     </div>
                     {info.title}
@@ -213,7 +217,7 @@ const Contact = () => {
                         {info.action && detailIndex === 0 ? (
                           <a
                             href={info.action}
-                            className="text-indigo-900 hover:text-indigo-700 font-medium transition-colors"
+                            className="text-green-900 hover:text-green-700 font-medium transition-colors"
                           >
                             {detail}
                           </a>
@@ -233,7 +237,7 @@ const Contact = () => {
                 href="https://wa.me/918627090587?text=Hello! I'm interested in your geotechnical services."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-lg font-semibold transition-colors flex items-center justify-center"
+                className="w-full bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-3xl font-semibold transition-colors flex items-center justify-center"
               >
                 <svg
                   className="w-5 h-5 mr-2"
@@ -248,14 +252,14 @@ const Contact = () => {
               <div className="grid grid-cols-2 gap-4">
                 <a
                   href="tel:+918627090587"
-                  className="bg-indigo-900 hover:bg-indigo-800 text-white px-6 py-3 rounded-lg font-semibold transition-colors flex items-center justify-center"
+                  className="bg-green-900 hover:bg-green-800 text-white px-6 py-3 rounded-3xl font-semibold transition-colors flex items-center justify-center"
                 >
                   <Phone className="w-4 h-4 mr-2" />
                   Call Now
                 </a>
                 <a
                   href="mailto:greenearthinfrastructure01@gmail.com"
-                  className="border-2 border-indigo-900 text-indigo-900 hover:bg-indigo-900 hover:text-white px-6 py-3 rounded-lg font-semibold transition-colors flex items-center justify-center"
+                  className="border-2 border-green-900 text-green-900 hover:bg-green-900 hover:text-white px-6 py-3 rounded-3xl font-semibold transition-colors flex items-center justify-center"
                 >
                   <Mail className="w-4 h-4 mr-2" />
                   Email Us
@@ -266,7 +270,7 @@ const Contact = () => {
         </div>
 
         {/* Map Section */}
-        <div className="mt-16 bg-white rounded-xl shadow-lg overflow-hidden">
+        {/* <div className="mt-16 bg-white rounded-xl shadow-lg overflow-hidden">
           <div className="p-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
               Find Our Office
@@ -289,7 +293,7 @@ const Contact = () => {
               title="Green Earth Infrastructure Office Location"
             ></iframe>
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );

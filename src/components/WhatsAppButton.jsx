@@ -1,5 +1,5 @@
 const WhatsAppButton = () => {
-  const whatsappNumber = "919876543210";
+  const whatsappNumber = "918627090587";
   const message =
     "Hello! I'm interested in your geotechnical services and would like to know more about your offerings.";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(

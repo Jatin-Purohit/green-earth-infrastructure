@@ -31,7 +31,7 @@ const Homepage = () => {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         {/* Background with overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-indigo-900/90 to-indigo-800/80 z-10"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-green-900/90 to-green-800/80 z-10"></div>
         <div className="absolute inset-0 bg-[url('/construction-site-with-drilling-equipment.jpg')] bg-cover bg-center"></div>
 
         {/* Animated SVG Waves */}
@@ -67,17 +67,17 @@ const Homepage = () => {
         <div className="relative z-30 text-center text-white px-4 max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fadeInUp">
             <span className="block">Green Earth</span>
-            <span className="block text-indigo-200">Infrastructure </span>
+            <span className="block text-green-200">Infrastructure </span>
           </h1>
           <p
-            className="text-xl md:text-2xl mb-8 text-indigo-100 animate-fadeInUp"
+            className="text-xl md:text-2xl mb-8 text-green-100 animate-fadeInUp"
             style={{ animationDelay: "0.2s" }}
           >
             Professional Geotechnical Investigation & Laboratory Testing
             Services
           </p>
           <p
-            className="text-lg mb-12 text-indigo-200 max-w-2xl mx-auto animate-fadeInUp"
+            className="text-lg mb-12 text-green-200 max-w-2xl mx-auto animate-fadeInUp"
             style={{ animationDelay: "0.4s" }}
           >
             Providing comprehensive soil analysis, foundation studies, and
@@ -90,14 +90,14 @@ const Homepage = () => {
           >
             <Link
               to="/services"
-              className="bg-white text-indigo-900 px-8 py-4 rounded-lg font-semibold hover:bg-indigo-50 transition-all duration-300 flex items-center justify-center group"
+              className="bg-white text-green-900 px-8 py-4 rounded-3xl font-semibold hover:bg-green-50 transition-all duration-300 flex items-center justify-center group"
             >
               Our Services
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
             <Link
               to="/contact"
-              className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-indigo-900 transition-all duration-300"
+              className="border-2 border-white text-white px-8 py-4 rounded-3xl font-semibold hover:bg-white hover:text-green-900 transition-all duration-300"
             >
               Contact Us
             </Link>
@@ -126,7 +126,7 @@ const Homepage = () => {
                 className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 animate-fadeInUp"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-900 mb-4">
+                <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-green-900 mb-4">
                   {feature.icon}
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">
@@ -154,8 +154,8 @@ const Homepage = () => {
 
           <div className="grid md:grid-cols-3 gap-8">
             <div className="group cursor-pointer">
-              <div className="bg-gradient-to-br from-indigo-50 to-indigo-100 p-8 rounded-xl hover:shadow-lg transition-all duration-300">
-                <h3 className="text-2xl font-bold text-indigo-900 mb-4">
+              <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-xl hover:shadow-lg transition-all duration-300">
+                <h3 className="text-2xl font-bold text-green-900 mb-4">
                   Soil Investigation
                 </h3>
                 <p className="text-gray-700 mb-4">
@@ -164,7 +164,7 @@ const Homepage = () => {
                 </p>
                 <Link
                   to="/services"
-                  className="text-indigo-900 font-semibold hover:text-indigo-700 flex items-center"
+                  className="text-green-900 font-semibold hover:text-green-700 flex items-center"
                 >
                   Learn More <ArrowRight className="ml-1 w-4 h-4" />
                 </Link>
@@ -172,8 +172,8 @@ const Homepage = () => {
             </div>
 
             <div className="group cursor-pointer">
-              <div className="bg-gradient-to-br from-indigo-50 to-indigo-100 p-8 rounded-xl hover:shadow-lg transition-all duration-300">
-                <h3 className="text-2xl font-bold text-indigo-900 mb-4">
+              <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-xl hover:shadow-lg transition-all duration-300">
+                <h3 className="text-2xl font-bold text-green-900 mb-4">
                   Laboratory Testing
                 </h3>
                 <p className="text-gray-700 mb-4">
@@ -182,7 +182,7 @@ const Homepage = () => {
                 </p>
                 <Link
                   to="/lab-testing"
-                  className="text-indigo-900 font-semibold hover:text-indigo-700 flex items-center"
+                  className="text-green-900 font-semibold hover:text-green-700 flex items-center"
                 >
                   Learn More <ArrowRight className="ml-1 w-4 h-4" />
                 </Link>
@@ -190,8 +190,8 @@ const Homepage = () => {
             </div>
 
             <div className="group cursor-pointer">
-              <div className="bg-gradient-to-br from-indigo-50 to-indigo-100 p-8 rounded-xl hover:shadow-lg transition-all duration-300">
-                <h3 className="text-2xl font-bold text-indigo-900 mb-4">
+              <div className="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-xl hover:shadow-lg transition-all duration-300">
+                <h3 className="text-2xl font-bold text-green-900 mb-4">
                   Field Testing
                 </h3>
                 <p className="text-gray-700 mb-4">
@@ -200,7 +200,7 @@ const Homepage = () => {
                 </p>
                 <Link
                   to="/services"
-                  className="text-indigo-900 font-semibold hover:text-indigo-700 flex items-center"
+                  className="text-green-900 font-semibold hover:text-green-700 flex items-center"
                 >
                   Learn More <ArrowRight className="ml-1 w-4 h-4" />
                 </Link>
