@@ -276,16 +276,16 @@ const LabTesting = () => {
             testing standards for accurate and reliable results.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <Badge className="bg-white text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
               ISO 17025 Certified
             </Badge>
-            <Badge className="bg-white text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
               ASTM Standards
             </Badge>
-            <Badge className="bg-white text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
               IS Code Compliant
             </Badge>
-            <Badge className="bg-white text-indigo-900 px-4 py-2 text-sm">
+            <Badge className=" text-indigo-900 px-4 py-2 text-sm">
               Quality Assured
             </Badge>
           </div>

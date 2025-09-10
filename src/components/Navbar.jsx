@@ -61,7 +61,7 @@ const Navbar = () => {
 
       {/* Main Navigation */}
       <nav
-        className={`sticky top-0 z-50 transition-all duration-300 ${
+        className={`sticky pt-4 pb-4 top-0 z-50 transition-all duration-300 ${
           isScrolled ? "bg-white/95 backdrop-blur-md shadow-lg" : "bg-white"
         }`}
       >
@@ -69,9 +69,13 @@ const Navbar = () => {
           <div className="flex justify-between items-center h-16">
             {/* Logo */}
             <Link to="/" className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-indigo-900 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">GI</span>
-              </div>
+              <img
+                src="/logo.png"
+                alt="logo"
+                className="w-28 h-28  rounded-lg flex items-center justify-center"
+              />
+              {/* <span className="text-white font-bold text-lg">GI</span> */}
+              {/* <img src="/logo.png" alt="" /> */}
               <span className="text-xl font-bold text-indigo-900">
                 Green Earth Infrastructure
               </span>

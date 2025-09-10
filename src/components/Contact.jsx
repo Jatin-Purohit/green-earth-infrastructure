@@ -48,10 +48,7 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6" />,
       title: "Email Address",
-      details: [
-        "greenearthinfrastructure01@gmail.com",
-        "projects@geotechearthworks.com",
-      ],
+      details: ["greenearthinfrastructure01@gmail.com"],
       action: "mailto:greenearthinfrastructure01@gmail.com",
     },
     {
@@ -85,9 +82,10 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
+        {/* <div className="grid lg:grid-cols-2 gap-12"> */}
+        <div>
           {/* Contact Form */}
-          <div className="bg-white rounded-xl shadow-lg p-8">
+          {/* <div className="bg-white rounded-xl shadow-lg p-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">
               Send us a Message
             </h2>
@@ -191,7 +189,7 @@ const Contact = () => {
                 Send Message
               </Button>
             </form>
-          </div>
+          </div> */}
 
           {/* Contact Information */}
           <div className="space-y-6">
@@ -232,7 +230,7 @@ const Contact = () => {
             {/* Quick Action Buttons */}
             <div className="space-y-4">
               <a
-                href="https://wa.me/919876543210?text=Hello! I'm interested in your geotechnical services."
+                href="https://wa.me/918627090587?text=Hello! I'm interested in your geotechnical services."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-lg font-semibold transition-colors flex items-center justify-center"
@@ -249,7 +247,7 @@ const Contact = () => {
 
               <div className="grid grid-cols-2 gap-4">
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+918627090587"
                   className="bg-indigo-900 hover:bg-indigo-800 text-white px-6 py-3 rounded-lg font-semibold transition-colors flex items-center justify-center"
                 >
                   <Phone className="w-4 h-4 mr-2" />
