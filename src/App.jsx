@@ -7,11 +7,13 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import WhatsAppButton from "./components/WhatsAppButton";
 import "./App.css";
+import ScrollToTop from "./components/scroll";
 
 function App() {
   return (
     <Router>
       <div className="min-h-screen bg-background">
+        <ScrollToTop />
         <Navbar />
         <Routes>
           <Route path="/" element={<Homepage />} />
