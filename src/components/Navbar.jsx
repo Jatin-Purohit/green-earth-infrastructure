@@ -29,11 +29,11 @@ const Navbar = () => {
     <>
       {/* Contact Bar */}
       <div className="bg-green-900 text-white py-2 px-4">
-        <div className="max-w-7xl mx-auto flex justify-between items-center text-sm">
+        <div className="max-w-7xl mx-auto flex justify-between items-center text-sm flex-col md:flex-row">
           <div className="flex items-center space-x-4">
             <span>Professional Geotechnical Services</span>
           </div>
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-4 mt-4 md:mt-0">
             <a
               href="tel:+918627090587"
               className="flex items-center space-x-1 hover:text-green-200 transition-colors"
@@ -43,7 +43,7 @@ const Navbar = () => {
             </a>
             <a
               href="tel:+919123456789"
-              className="flex items-center space-x-1 hover:text-green-200 transition-colors"
+              className="flex items-center space-x-1 hover:text-green-200 transition-colors hidden md:flex"
             >
               <Phone size={14} />
               <span>+91 9814284447</span>
